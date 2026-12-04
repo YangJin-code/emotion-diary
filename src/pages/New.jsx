@@ -18,7 +18,7 @@ const New = () => {
   }
   return (
     <div>
-      <Header title="새 일기 쓰기" 
+      <Header title="새 식단 일기 쓰기" 
         leftChild={<Button 
           onClick={()=>nav(-1)}
           text="< 뒤로가기"/>}

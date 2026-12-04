@@ -13,14 +13,14 @@ const Edit = () => {
   const curDiaryItem=useDiary(id)
 
   const onClickDelete=()=>{
-    if(window.confirm('일기를 정말 삭제할까요? ')){
+    if(window.confirm('식단 일기를 정말 삭제할까요? ')){
       onDelete(id)
       nav('/', { replace: true })
     }
   }
   
   const onSubmit =(input)=>{
-    if(window.confirm('일기를 정말 수정할까요? ')){
+    if(window.confirm('식단 일기를 정말 수정할까요? ')){
       onUpdate(
         id,
         input.createdDate,

@@ -12,7 +12,7 @@ const useDiary = (id) => {
             (item) => String(item.id) == String(id)
         )
         if (!currentDiaryItem) {
-            window.alert('존재하지 않는 일기입니다.')
+            window.alert('존재하지 않는 식단 일기입니다.')
             nav('/', { replace: true })
         }
 

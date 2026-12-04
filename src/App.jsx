@@ -18,7 +18,7 @@ const mockData = [
     id: 1,
     createdDate: new Date("2026-12-03").getTime(),
     emotionId: 1,
-    content: '1번 일기 내용'
+    content: '1번 일기 내용 아침: 점심: 저녁:'
   },
   {
     id: 2,
