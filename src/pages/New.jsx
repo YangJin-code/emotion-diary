@@ -4,10 +4,12 @@ import Button from '../components/Button'
 import Editor from './../components/Editor'
 import { useNavigate } from 'react-router-dom'
 import { DiaryDispatchContext } from '../App'
+import useTitle from '../hooks/useTitle'
 const New = () => {
   const nav = useNavigate()
   const {onCreate}= useContext(DiaryDispatchContext)
 
+  useTitle('새 일기 쓰기')
   const onSubmit=(input)=>{
     onCreate(
       input.createdDate.getTime(),
@@ -18,7 +20,7 @@ const New = () => {
   }
   return (
     <div>
-      <Header title="새 식단 일기 쓰기" 
+      <Header title="새 일기 쓰기" 
         leftChild={<Button 
           onClick={()=>nav(-1)}
           text="< 뒤로가기"/>}

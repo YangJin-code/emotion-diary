@@ -20,7 +20,7 @@ const Viewer = ({ emotionId, content }) => {
                 </div>
             </section>
             <section className="content-section">
-                <h4>오늘의 식단 일기</h4>
+                <h4>오늘의 일기</h4>
                 <div className="content-wrapper">
                     {content}
                 </div>
